@@ -3,6 +3,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paused = false;
   const INK = '#101A3A', BLUE = '#2140C8', RED = '#E2432F';
 
   // Fit a canvas to its box at device resolution and return its drawing context.
@@ -22,7 +23,7 @@
     const tick = t => {
       const dt = Math.max(0, Math.min(t - last, 50));
       last = t;
-      draw(dt);
+      if (!paused) draw(dt);
       id = visible ? requestAnimationFrame(tick) : 0;
     };
     new IntersectionObserver(([e]) => {
@@ -82,7 +83,7 @@
   }
   function begin() {
     swaps = 0; startLen = length(); solved = false; wait = 700; trip = 0;
-    if (calm) { while (improve()); finish(); draw(0); }
+    if (calm) { while (improve()); old = []; fresh = []; finish(); draw(0); }
   }
   // Apply the single best 2-opt swap. Returns false when none helps.
   function improve() {
@@ -245,6 +246,128 @@
   crowd();
   new ResizeObserver(() => { sv = fit(sim); crowd(); if (calm) simulate(0); }).observe(sim);
   if (!calm) loop(sim, simulate);
+
+  /* ---------- Pause button for everything that loops ---------- */
+  const pause = $('#pause');
+  if (calm) pause.hidden = true;
+  pause.addEventListener('click', () => {
+    paused = !paused;
+    document.body.classList.toggle('paused', paused);
+    pause.setAttribute('aria-pressed', paused);
+    pause.textContent = paused ? 'Play animations' : 'Pause animations';
+  });
+
+  /* ---------- Name: letters widen near the pointer ---------- */
+  const title = $('.hero h1');
+  title.setAttribute('aria-label', title.textContent.trim());
+  $$('span', title).forEach(s => {
+    const word = s.textContent;
+    s.setAttribute('aria-hidden', 'true');
+    s.replaceChildren(...[...word].map(ch => Object.assign(document.createElement('i'), { textContent: ch })));
+  });
+  if (!calm) {
+    const letters = $$('i', title).map((el, i) => ({ el, i, w: 50 }));
+    let px = null, py = null, clock = 0, boxes = [];
+    const measure = () => { boxes = letters.map(l => l.el.getBoundingClientRect()); };
+    const hero = $('.hero');
+    hero.addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      px = e.clientX; py = e.clientY;
+      photo.style.setProperty('--px', `${(px / innerWidth - .5) * 26}px`);
+    });
+    hero.addEventListener('pointerleave', () => { px = null; });
+    letters.forEach(l => l.el.style.setProperty('--w', 50));
+    loop(title, dt => {
+      clock += dt;
+      if (px !== null) measure();
+      letters.forEach((l, k) => {
+        let goal = 122 + Math.sin(clock / 900 - l.i * .7) * 9; // slow wave while idle
+        if (px !== null) {
+          const b = boxes[k], d = Math.hypot(b.left + b.width / 2 - px, b.top + b.height / 2 - py);
+          goal = 98 + 52 * Math.exp(-((d / 170) ** 2));
+        }
+        if (clock < k * 70) goal = 50;
+        l.w += (goal - l.w) * Math.min(1, dt / 130);
+        l.el.style.setProperty('--w', l.w.toFixed(1));
+      });
+    });
+  }
+
+  /* ---------- Headings stretch open, statement lights up word by word ---------- */
+  $$('main h2:not(.big)').filter(h => !h.closest('.contact')).forEach(h => { h.classList.add('stretch'); seen.observe(h); });
+  $$('.more details').forEach((d, i) => d.style.setProperty('--i', i));
+  seen.observe($('.more'));
+  const says = $$('.big, .contact h2').map(h => {
+    h.classList.add('lit');
+    const words = h.textContent.trim().split(/\s+/);
+    h.replaceChildren(...words.flatMap(w => [Object.assign(document.createElement('span'), { textContent: w }), ' ']));
+    return { h, words: $$('span', h) };
+  });
+  const jobs = $$('.journey > li'), shots = $$('.shot img'), bar = $('.progress');
+  function scrolled() {
+    const vh = innerHeight, max = document.documentElement.scrollHeight - vh;
+    const y = Math.max(0, Math.min(1, scrollY / max));
+    bar.style.setProperty('--p', y);
+    if (calm) { jobs.forEach(j => j.classList.add('near')); return; }
+    for (const s of says) {
+      const k = (vh * .92 - s.h.getBoundingClientRect().top) / (vh * .5);
+      // the last section cannot scroll further, so the page end always completes it
+      s.words.forEach((w, i) => w.style.setProperty('--o', y > .985 || k * s.words.length > i ? 1 : .22));
+    }
+    jobs.forEach(j => { if (j.getBoundingClientRect().top < vh * .8) j.classList.add('near'); });
+    shots.forEach(i => {
+      const r = i.parentElement.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) i.style.setProperty('--s', Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height))).toFixed(3));
+    });
+  }
+  let queued = false;
+  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; scrolled(); }); } };
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  scrolled();
+
+  /* ---------- Skills: a train stops at every station ---------- */
+  if (!calm) $$('.line').forEach((l, n) => {
+    const ul = $('ul', l), stations = $$('li', l), train = document.createElement('li');
+    train.className = 'train'; train.setAttribute('aria-hidden', 'true');
+    ul.append(train);
+    let i = -1, clock = -1600 - n * 170;
+    loop(ul, dt => {
+      if ((clock += dt) < 0) return;
+      clock = -1250;
+      const from = stations[i];
+      if (from) from.classList.remove('now');
+      i = (i + 1) % stations.length;
+      const to = stations[i];
+      const jump = !from || from.offsetTop !== to.offsetTop || i === 0;
+      const move = () => {
+        train.style.transform = `translate(${to.offsetLeft}px,${to.offsetTop}px)`;
+        to.classList.add('now');
+      };
+      if (jump) { // new row, or back to the start: fade out and in
+        train.style.opacity = 0;
+        setTimeout(() => { train.style.transition = 'none'; move(); train.offsetWidth; train.style.transition = ''; train.style.opacity = 1; }, 220);
+      } else move();
+    });
+  });
+
+  /* ---------- Contact form: the route advances as fields are completed ---------- */
+  const form = $('#write'), fields = $$('input,textarea', form), send = $('button', form);
+  const rail = Object.assign(document.createElement('div'), { className: 'rail' });
+  rail.append(document.createElement('i'));
+  const ends = [...fields, send].map(() => Object.assign(document.createElement('div'), { className: 'stop' }));
+  form.prepend(rail, ...ends);
+  function layForm() {
+    const ys = [...fields, send].map(f => f.offsetTop + Math.min(f.offsetHeight, 52) / 2);
+    ends.forEach((s, i) => { s.style.top = `${ys[i] - 14}px`; });
+    rail.style.top = `${ys[0]}px`; rail.style.height = `${ys[ys.length - 1] - ys[0]}px`;
+    let k = 0;
+    while (k < fields.length && fields[k].value && fields[k].checkValidity()) k++;
+    ends.forEach((s, i) => s.classList.toggle('done', i < k || k === fields.length));
+    rail.style.setProperty('--f', k ? (ys[k] - ys[0]) / (ys[ys.length - 1] - ys[0]) : 0);
+  }
+  form.addEventListener('input', layForm);
+  new ResizeObserver(layForm).observe(form);
 
   /* ---------- Certificates ---------- */
   $$('.fan a').forEach((a, i, all) => {
