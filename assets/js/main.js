@@ -173,6 +173,7 @@
   const seen = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
   }), { threshold: .2 });
+  $$('.grid article').forEach((a, i) => a.style.setProperty('--i', i % 3));
   $$('.line, .grid article, .fan').forEach(el => seen.observe(el));
 
   /* ---------- Experience: a route that fills in as you scroll ---------- */
@@ -247,6 +248,23 @@
   new ResizeObserver(() => { sv = fit(sim); crowd(); if (calm) simulate(0); }).observe(sim);
   if (!calm) loop(sim, simulate);
 
+  /* ---------- Project scenes (drawn in scenes.js) ---------- */
+  $$('.scene').forEach(canvas => {
+    const scene = projectScenes[canvas.dataset.scene];
+    if (!scene) return; // the epidemic has its own simulation above
+    let view = null, time = 0, rate = 1;
+    const paint = t => {
+      if (!view || !view.w) return;
+      view.g.save(); view.g.scale(view.w / 480, view.h / 300); scene.draw(view.g, t); view.g.restore();
+    };
+    new ResizeObserver(() => { view = fit(canvas); paint(calm ? scene.still : time); }).observe(canvas);
+    if (calm) { document.fonts.ready.then(() => paint(scene.still)); return; }
+    const card = canvas.closest('article');
+    card.addEventListener('pointerenter', () => { rate = 1.8; });
+    card.addEventListener('pointerleave', () => { rate = 1; });
+    loop(canvas, dt => { time += dt / 1000 * rate; paint(time); });
+  });
+
   /* ---------- Pause button for everything that loops ---------- */
   const pause = $('#pause');
   if (calm) pause.hidden = true;
@@ -295,15 +313,13 @@
 
   /* ---------- Headings stretch open, statement lights up word by word ---------- */
   $$('main h2:not(.big)').filter(h => !h.closest('.contact')).forEach(h => { h.classList.add('stretch'); seen.observe(h); });
-  $$('.more details').forEach((d, i) => d.style.setProperty('--i', i));
-  seen.observe($('.more'));
   const says = $$('.big, .contact h2').map(h => {
     h.classList.add('lit');
     const words = h.textContent.trim().split(/\s+/);
     h.replaceChildren(...words.flatMap(w => [Object.assign(document.createElement('span'), { textContent: w }), ' ']));
     return { h, words: $$('span', h) };
   });
-  const jobs = $$('.journey > li'), shots = $$('.shot img'), bar = $('.progress');
+  const jobs = $$('.journey > li'), bar = $('.progress');
   function scrolled() {
     const vh = innerHeight, max = document.documentElement.scrollHeight - vh;
     const y = Math.max(0, Math.min(1, scrollY / max));
@@ -315,10 +331,6 @@
       s.words.forEach((w, i) => w.style.setProperty('--o', y > .985 || k * s.words.length > i ? 1 : .22));
     }
     jobs.forEach(j => { if (j.getBoundingClientRect().top < vh * .8) j.classList.add('near'); });
-    shots.forEach(i => {
-      const r = i.parentElement.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < vh) i.style.setProperty('--s', Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height))).toFixed(3));
-    });
   }
   let queued = false;
   const queue = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; scrolled(); }); } };
@@ -378,11 +390,11 @@
   });
   const viewer = $('#viewer'), big = $('#viewer-img');
   document.addEventListener('click', e => {
-    const a = e.target.closest('[data-cert]');
+    const a = e.target.closest('[data-cert],[data-view]');
     if (!a || e.metaKey || e.ctrlKey || !viewer.showModal) return;
     e.preventDefault();
     big.src = a.getAttribute('href');
-    big.alt = $('img', a)?.alt || a.textContent;
+    big.alt = a.dataset.view || $('img', a)?.alt || a.textContent;
     viewer.showModal();
   });
   $('#viewer-close').addEventListener('click', () => viewer.close());

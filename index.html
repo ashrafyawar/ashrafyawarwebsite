@@ -59,9 +59,9 @@
     </section>
 
     <section class="about wrap" id="about">
-      <h2 class="big">I build enterprise systems end to end, connect them to each other, and move old ones onto newer technology.</h2>
+      <h2 class="big">I engineer enterprise software end to end: scalable Spring Boot services, secure system integrations, and legacy platform modernization.</h2>
       <div class="about-cols">
-        <p>Most of my work has been in insurance and financial services: backend services, integrations, and the interfaces that customers and agencies use every day.</p>
+        <p>I specialize in insurance and financial services, delivering data services in Java and Oracle PL/SQL, enterprise integration over ESB, and central authentication across customer and agency domains.</p>
         <p>I’m Mohammad Ashraf Yawar, and I go by Eşref Yaver. I studied at Gebze Technical University on a full YTB scholarship. Away from the keyboard, I’ve played cricket for the Türkiye national team.</p>
         <dl class="facts">
           <div><dt>Based in</dt><dd>İstanbul, Türkiye</dd></div>
@@ -159,105 +159,78 @@
       <div class="wrap">
         <h2>Projects</h2>
         <div class="grid">
-          <article class="p-travel">
-            <div class="shot"><img src="assets/img/web/travelnest.webp" width="1360" height="710" alt="TravelNest home page with a flight search form"></div>
+          <article>
+            <canvas class="scene" data-scene="travel" role="img" aria-label="A plane flies between destinations while the search switches from flight to hotel to car."></canvas>
             <h3>TravelNest</h3>
             <p>An online travel agency for a US startup, with search built on the Amadeus and Google Places APIs and a Django backend.</p>
-            <p class="links"><a href="https://youtu.be/geXzj_WKZno">Watch the demo</a></p>
+            <p class="links"><a href="https://youtu.be/geXzj_WKZno">Demo</a> <a href="assets/img/web/travelnest.webp" data-view="TravelNest home page with a flight search form">Screenshot</a></p>
           </article>
-
-          <article class="p-jwt">
-            <div class="shot flow">
-              <svg viewBox="0 0 400 330" role="img" aria-label="An Angular app sends a signed token to Spring Security, which checks it before data is read from MySQL.">
-                <path class="wire" d="M200 72V256"/>
-                <g class="token"><rect x="172" y="-13" width="56" height="26"/><text x="200" y="5">JWT</text></g>
-                <g><rect x="60" y="24" width="280" height="56"/><text x="200" y="59">Angular</text></g>
-                <g class="guard"><rect x="60" y="137" width="280" height="56"/><text x="200" y="172">Spring Security</text></g>
-                <g><rect x="60" y="250" width="280" height="56"/><text x="200" y="285">MySQL</text></g>
-              </svg>
-            </div>
-            <h3>Sign-in and roles with Spring and Angular</h3>
+          <article>
+            <canvas class="scene" data-scene="jwt" role="img" aria-label="An Angular app sends a signed token to Spring Security, which checks it before data is read from MySQL."></canvas>
+            <h3>Spring and Angular sign-in</h3>
             <p>A Spring Boot API with JWT authentication, separate user and admin views, and weather data that can be filtered.</p>
-            <p class="links"><a href="https://youtu.be/EoBOafwPAPQ">Watch the demo</a> <a href="https://github.com/ashrafyawar/JWT-CRUD-Using-Angular-Spring-MySQL">Read the code</a></p>
+            <p class="links"><a href="https://youtu.be/EoBOafwPAPQ">Demo</a> <a href="https://github.com/ashrafyawar/JWT-CRUD-Using-Angular-Spring-MySQL">Code</a></p>
           </article>
-
-          <article class="p-covid">
-            <div class="shot sim"><canvas id="sim" role="img" aria-label="Small live simulation: moving dots infect each other, then recover."></canvas></div>
-            <h3>Covid-19 simulator</h3>
-            <p>A Java desktop app that uses design patterns to simulate an epidemic in an imaginary city. The moving dots are a small browser version of the idea.</p>
-            <p class="links"><a href="https://youtu.be/cDb3XDi47NA">Watch the demo</a> <a href="https://github.com/ashrafyawar/Covid-19-Simulator-Using-Java">Read the code</a> <a href="assets/apps/Epidemic_Simulator.exe" download>Download for Windows</a></p>
-          </article>
-
-          <article class="p-network">
-            <div class="shot"><img src="assets/img/web/network.webp" width="1360" height="731" alt="Network management dashboard with device counts and recent logs"></div>
+          <article>
+            <canvas class="scene" data-scene="network" role="img" aria-label="Data moves between a hub and its devices. One device goes down, then comes back."></canvas>
             <h3>Private 5G network manager</h3>
             <p>A full-stack app that simulates managing and monitoring private networks, built with Vue, Django and PostgreSQL.</p>
-            <p class="links"><a href="https://youtu.be/yAlNvwV-gII">Watch the demo</a> <a href="https://github.com/ashrafyawar/Network-Management-System-With-VUEjs-Django-PostgreSQL">Read the code</a></p>
+            <p class="links"><a href="https://youtu.be/yAlNvwV-gII">Demo</a> <a href="https://github.com/ashrafyawar/Network-Management-System-With-VUEjs-Django-PostgreSQL">Code</a> <a href="assets/img/web/network.webp" data-view="Network management dashboard with device counts and recent logs">Screenshot</a></p>
           </article>
-        </div>
-
-        <h3 class="more-title">More projects</h3>
-        <div class="more">
-          <details>
-            <summary>Traveling salesperson and general routing <span>Graduation project</span></summary>
-            <div class="more-body">
-              <div><p>A generalized TSP solution using Christofides’ approximation algorithm, compared with exhaustive search on speed and route quality. The map at the top of this page is a nod to it and uses a simpler method called 2-opt.</p>
-              <p class="links"><a href="https://youtu.be/RDNphFgWQ2M">Watch the demo</a> <a href="https://github.com/ashrafyawar/Minimum_General_Routing_Problem_Graduation_Project">Read the code</a> <a href="assets/apps/tsp.exe" download>Download for Windows</a></p></div>
-            </div>
-          </details>
-          <details>
-            <summary>Book Worm <span>Django, machine learning</span></summary>
-            <div class="more-body">
-              <div><p>A team-built web app that recommends books using machine learning models and data analysis, with Django, PostgreSQL and Firebase.</p>
-              <p class="links"><a href="https://youtu.be/Byn55xyMOlQ">Watch the demo</a> <a href="https://github.com/ashrafyawar/Book-Worm-Web-Application">Read the code</a></p></div>
-              <img src="assets/img/web/bookworm.webp" width="1360" height="710" loading="lazy" alt="Book Worm page showing a grid of book covers">
-            </div>
-          </details>
-          <details>
-            <summary>Systems programming in C <span>Linux, threads, sockets</span></summary>
-            <div class="more-body">
-              <div><p>University projects on processes, semaphores, threads and sockets. The final one is a set of client, server and worker programs that answer queries together.</p>
-              <p class="links"><a href="https://github.com/ashrafyawar/Systems-Programming-Projects">Read the code</a></p></div>
-            </div>
-          </details>
-          <details>
-            <summary>Ball Bouncer <span>Robotics team project</span></summary>
-            <div class="more-body">
-              <div><p>A semester project by a team of computer engineering students.</p>
-              <p class="links"><a href="https://youtu.be/uS5646jweyM">Watch the demo</a> <a href="https://github.com/ashrafyawar/Ball-Bouncer-Project">Read the code</a></p></div>
-              <img src="assets/img/web/ball-bouncer.webp" width="700" height="578" loading="lazy" alt="Servo arms mounted around a clear acrylic base with a circuit board">
-            </div>
-          </details>
-          <details>
-            <summary>Airport management system <span>Java, Swing</span></summary>
-            <div class="more-body">
-              <div><p>A desktop app for running an airport, built by our data structures and algorithms team in pure Java.</p>
-              <p class="links"><a href="https://youtu.be/scWSrEatLXc">Watch the demo</a> <a href="assets/projects/dataStructureProject/html/dataProject.html">Read the write-up</a> <a href="https://github.com/ashrafyawar/Airport-Management-System-GUI-Project">Read the code</a></p></div>
-              <img src="assets/img/web/airport.webp" width="1360" height="765" loading="lazy" alt="Airport administration screen of the desktop app">
-            </div>
-          </details>
-          <details>
-            <summary>Hotel management database <span>SQL</span></summary>
-            <div class="more-body">
-              <div><p>Database design for a hotel, covering reservations and the flow of data between offices.</p>
-              <p class="links"><a href="https://www.youtube.com/watch?v=xR4YtGe8Rp4">Watch the demo</a> <a href="https://github.com/ashrafyawar/Hotel-Management-System-DBMS-Project">Read the code</a></p></div>
-              <img src="assets/img/web/hotel-er.webp" width="1360" height="1039" loading="lazy" alt="Entity relationship diagram of the hotel database">
-            </div>
-          </details>
-          <details>
-            <summary>Zippel’s algorithm <span>Python, Pygame</span></summary>
-            <div class="more-body">
-              <div><p>A team implementation of Zippel’s algorithm for multivariate polynomial interpolation, with a graphical interface.</p>
-              <p class="links"><a href="https://www.youtube.com/watch?v=X_CgiK3mx4c">Watch the demo</a> <a href="https://github.com/ashrafyawar/Zippel-Algorithm-Implementation-With-GUI">Read the code</a></p></div>
-            </div>
-          </details>
-          <details>
-            <summary>My first web pages <span>HTML and CSS</span></summary>
-            <div class="more-body">
-              <div><p>Four pages I made while learning with freeCodeCamp. I keep them here to remember where I started.</p>
-              <p class="links"><a href="assets/projects/tribute_page/tributePage.html">Tribute page</a> <a href="assets/projects/technical_documentation_page/technicalDocumentationPage.html">Technical documentation</a> <a href="assets/projects/survey_form_page/surveyFormPage.html">Survey form</a> <a href="assets/projects/product_landing_page/productLandingPage.html">Product landing page</a></p></div>
-            </div>
-          </details>
+          <article>
+            <canvas class="scene" data-scene="tsp" role="img" aria-label="Christofides’ algorithm in three steps: a spanning tree, a matching of its odd stops, then one tour."></canvas>
+            <h3>Traveling salesperson</h3>
+            <p>My graduation project on route planning: a generalized TSP solution using Christofides’ algorithm, compared with exhaustive search.</p>
+            <p class="links"><a href="https://youtu.be/RDNphFgWQ2M">Demo</a> <a href="https://github.com/ashrafyawar/Minimum_General_Routing_Problem_Graduation_Project">Code</a> <a href="assets/apps/tsp.exe" download>Windows app</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="covid" id="sim" role="img" aria-label="Moving dots infect each other, then recover."></canvas>
+            <h3>Covid-19 simulator</h3>
+            <p>A Java desktop app that uses design patterns to simulate an epidemic in an imaginary city.</p>
+            <p class="links"><a href="https://youtu.be/cDb3XDi47NA">Demo</a> <a href="https://github.com/ashrafyawar/Covid-19-Simulator-Using-Java">Code</a> <a href="assets/apps/Epidemic_Simulator.exe" download>Windows app</a> <a href="assets/img/web/covid.webp" data-view="Epidemic simulator window with coloured dots spread across a city">Screenshot</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="books" role="img" aria-label="A marker scans a shelf of books and the recommended ones rise."></canvas>
+            <h3>Book Worm</h3>
+            <p>A team-built web app that recommends books using machine learning models and data analysis, with Django and PostgreSQL.</p>
+            <p class="links"><a href="https://youtu.be/Byn55xyMOlQ">Demo</a> <a href="https://github.com/ashrafyawar/Book-Worm-Web-Application">Code</a> <a href="assets/img/web/bookworm.webp" data-view="Book Worm page showing a grid of book covers">Screenshot</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="systems" role="img" aria-label="Clients put requests in a queue and worker threads take them one at a time."></canvas>
+            <h3>Systems programming in C</h3>
+            <p>University projects on processes, semaphores, threads and sockets, ending with client, server and worker programs.</p>
+            <p class="links"><a href="https://github.com/ashrafyawar/Systems-Programming-Projects">Code</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="airport" role="img" aria-label="A plane takes off from a runway at night, past the control tower."></canvas>
+            <h3>Airport management system</h3>
+            <p>A desktop app for running an airport, built by our data structures and algorithms team in pure Java and Swing.</p>
+            <p class="links"><a href="https://youtu.be/scWSrEatLXc">Demo</a> <a href="assets/projects/dataStructureProject/html/dataProject.html">Write-up</a> <a href="https://github.com/ashrafyawar/Airport-Management-System-GUI-Project">Code</a> <a href="assets/img/web/airport.webp" data-view="Airport administration screen of the desktop app">Screenshot</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="ball" role="img" aria-label="A plate on servo arms bounces a ball."></canvas>
+            <h3>Ball Bouncer</h3>
+            <p>A robotics semester project, built by a team of computer engineering students.</p>
+            <p class="links"><a href="https://youtu.be/uS5646jweyM">Demo</a> <a href="https://github.com/ashrafyawar/Ball-Bouncer-Project">Code</a> <a href="assets/img/web/ball-bouncer.webp" data-view="Servo arms mounted around a clear acrylic base with a circuit board">Screenshot</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="hotel" role="img" aria-label="Windows of a hotel light up as rooms are booked."></canvas>
+            <h3>Hotel management database</h3>
+            <p>Database design for a hotel, covering reservations and the flow of data between offices.</p>
+            <p class="links"><a href="https://www.youtube.com/watch?v=xR4YtGe8Rp4">Demo</a> <a href="https://github.com/ashrafyawar/Hotel-Management-System-DBMS-Project">Code</a> <a href="assets/img/web/hotel-er.webp" data-view="Entity relationship diagram of the hotel database">Screenshot</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="zippel" role="img" aria-label="Sample points appear and a curve is drawn through them."></canvas>
+            <h3>Zippel’s algorithm</h3>
+            <p>A team implementation of Zippel’s algorithm for polynomial interpolation, in Python with a Pygame interface.</p>
+            <p class="links"><a href="https://www.youtube.com/watch?v=X_CgiK3mx4c">Demo</a> <a href="https://github.com/ashrafyawar/Zippel-Algorithm-Implementation-With-GUI">Code</a></p>
+          </article>
+          <article>
+            <canvas class="scene" data-scene="web" role="img" aria-label="A simple web page assembles itself block by block."></canvas>
+            <h3>My first web pages</h3>
+            <p>Four pages I made while learning HTML and CSS with freeCodeCamp. I keep them to remember where I started.</p>
+            <p class="links"><a href="assets/projects/tribute_page/tributePage.html">Tribute</a> <a href="assets/projects/technical_documentation_page/technicalDocumentationPage.html">Docs</a> <a href="assets/projects/survey_form_page/surveyFormPage.html">Survey</a> <a href="assets/projects/product_landing_page/productLandingPage.html">Product</a></p>
+          </article>
         </div>
       </div>
     </section>
@@ -331,11 +304,12 @@
     <a href="#top">Back to top</a>
   </footer>
 
-  <dialog id="viewer" aria-label="Certificate">
+  <dialog id="viewer" aria-label="Larger picture">
     <button type="button" class="btn btn-solid" id="viewer-close">Close</button>
     <img alt="" id="viewer-img">
   </dialog>
 
+  <script src="assets/js/scenes.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
