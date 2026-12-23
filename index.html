@@ -1,1184 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <!-- Basic Page Needs
-    ================================================== -->
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-    <title>Eşref Yaver Portfolio</title>
-
-    <meta name="description" content="porfolio page">
-    <meta name="author" content="mohammad ashraf yawar">
-    <meta name="keywords" content="developer">
-
-    <!-- Mobile Specific Metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0">
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
-
-    <!-- Favicon
-    ================================================== -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.jpg">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon.JPG">
-
-    <!-- Stylesheets
-    ================================================== -->
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/responsive.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eşref Yaver, software engineer</title>
+  <meta name="claude:search" content="Personal portfolio website of a software engineer, with experience, skills, projects, certificates and a contact form. Bright yellow, blue and navy, themed as a route map, with a live traveling salesperson solver that visitors click to add stops.">
+  <meta name="description" content="Eşref Yaver (Ashraf Yawar) is a software engineer in İstanbul with four years of Java, Spring Boot and Angular in insurance. Projects, experience and contact.">
+  <meta name="author" content="Mohammad Ashraf Yawar">
+  <meta name="theme-color" content="#FFC61A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eşref Yaver, software engineer">
+  <meta property="og:description" content="Four years of Java, Spring Boot and Angular in insurance. Projects, experience and contact.">
+  <meta property="og:url" content="https://ashrafyawar.github.io/ashrafyawarwebsite/">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/web/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
 
-<body>
+  <header class="bar">
+    <a class="bar-name" href="#top">Eşref Yaver</a>
+    <button class="bar-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <header id="masthead" class="site-header" data-anchor-target=".hero" data-top="background: rgba(255,255,255,0); padding: 30px 0; box-shadow: 0px 0px 20px 6px rgba(0, 0, 0, 0);" data-top-bottom="background: rgba(255,255,255,1); padding: 10px 0; box-shadow: 0px 0px 20px 6px rgba(0, 0, 0, 0.2);">
-        <nav id="primary-navigation" class="site-navigation">
-            <div class="container">
-                <div class="navbar-header page-scroll">
-
-                    <button type="button" class="navbar-toggle collapsed" data-target="#portfolio-perfect-collapse" aria-expanded="false">
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                    </button>
-
-                </div>
-                <!-- /.navbar-header -->
-
-                <div class="main-menu" id="portfolio-perfect-collapse">
-                    <ul class="nav navbar-nav navbar-right">
-                        <li class="page-scroll"><a href="#hero">Home</a></li>
-                        <li class="page-scroll"><a href="#about">About</a></li>
-                        <li class="page-scroll"><a href="#service">Currently</a></li>
-                        <li class="page-scroll"><a href="#portfolio">Portfolio</a></li>
-                        <li class="page-scroll"><a href="#contact">Contact</a></li>
-                    </ul>
-                    <!-- /.navbar-nav -->
-                </div>
-                <!-- /.navbar-collapse -->
-            </div>
-        </nav>
-        <!-- /.primary-navigation -->
-    </header>
-    <!-- /#header -->
-    
-    <div id="hero" class="hero">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-md-6">
-                    <h1>Eşref Yaver</h1>
-                    <div class="page-scroll">
-                        <p class="job-title">Computer Science Engineer & Software Developer</p>
-                        <a href="#contact" class="btn btn-fill ">Read Me Out :)</a>
-                        <div class="clearfix visible-xxs"></div>
-                        <a href="#portfolio" class="btn btn-border">More About Me</a>
-                    </div>
-                </div>
-
-                <div class="col-md-6 text-right">
-                    <img src="assets/img/ashraf.png" alt="alex-vidal">
-                </div>
-            </div>
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1><span>Eşref</span> <span>Yaver</span></h1>
+        <p class="lead">Software engineer in İstanbul. I’ve spent four years building insurance software with Java, Spring Boot and Angular.</p>
+        <p class="actions">
+          <a class="btn btn-solid" href="#projects">See projects</a>
+          <a class="btn" href="assets/cv/cv.pdf" download="Esref-Yaver-CV.pdf">Download CV</a>
+        </p>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="route" role="img" aria-label="Animated map: a tangled route through scattered stops is straightened step by step until no swap makes it shorter."></canvas>
+        <img class="walker" src="assets/img/web/esref-walking.webp" width="280" height="632" alt="Eşref walking with a backpack and a jacket over his arm">
+      </div>
+      <div class="solver">
+        <p id="solver-text" role="status">I once wrote a project on finding the shortest route through many stops. This map is solving one now.</p>
+        <div class="solver-buttons">
+          <button type="button" class="btn" id="add-stop">Add a stop</button>
+          <button type="button" class="btn" id="new-map">New map</button>
         </div>
-    </div>
-    <!-- /.hero -->
+      </div>
+    </section>
 
-    <main id="main" class="site-main">
+    <section class="about wrap" id="about">
+      <h2 class="big">I build enterprise systems end to end, connect them to each other, and move old ones onto newer technology.</h2>
+      <div class="about-cols">
+        <p>Most of my work has been in insurance and financial services: backend services, integrations, and the interfaces that customers and agencies use every day.</p>
+        <p>I’m Mohammad Ashraf Yawar, and I go by Eşref Yaver. I studied at Gebze Technical University on a full YTB scholarship. Away from the keyboard, I’ve played cricket for the Türkiye national team.</p>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>İstanbul, Türkiye</dd></div>
+          <div><dt>Turkish</dt><dd>Native</dd></div>
+          <div><dt>English</dt><dd>Advanced</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        <section id="about" class="site-section section-about text-center">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 col-md-offset-3">
-                        <h2>About</h2>
-                        <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                        <p>Hello! This is Ashraf Yawar, Software Engineer and Web Developer At Allianz Turkey,If you have a project that you want to get started or think
-                            you need my help with something, then get in touch with me.</p>
-                        <a href="assets/cv/cv.pdf" class="btn btn-fill" target="_blank" download>Download My CV</a>
-                    </div>
-                </div>
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="journey" id="journey">
+          <li>
+            <p class="when">Aug 2022 to Nov 2026</p>
+            <div>
+              <h3>Software Engineer, Allianz Türkiye</h3>
+              <ul>
+                <li>Built the Agency Targeting System end to end, cutting targeting time from days to minutes for more than 1,000 agencies.</li>
+                <li>Combined weather forecasts with policy data to send risk alerts to thousands of vehicle and home policyholders.</li>
+                <li>Integrated CAS central authentication for agencies and the core web app.</li>
+                <li>Delivered data services for the agency and customer domains.</li>
+              </ul>
+              <p class="with">Java, Spring Boot, Angular, Oracle PL/SQL, Oracle ESB</p>
             </div>
-        </section>
-        <!-- /.secton-about -->
-
-        <section class="site-section section-skills">
-            <div class="container">
-                <div class="text-center">
-                    <h3>My Skills</h3>
-                    <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                </div>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>html/css</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="90"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>bootstrap</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="60"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>saas</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="90"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>javascript,es5,es6</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="85"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>ajax</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="30"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>jquery</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="60"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>react.js</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="5"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>json/xml</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>python</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="85"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>django framework</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="45"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>mysql</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>postgress</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="20"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>java</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="80"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>c#</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="40"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>c/c++</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="80"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>common lisp</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="30"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>prolog</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="20"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>verilog hdl</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="40"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <br>
-                        <div class="skill">
-                            <h4>TypeScript</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="60"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-
-                    </div>
-                </div>
+          </li>
+          <li>
+            <p class="when">Sep 2023 to Mar 2024</p>
+            <div>
+              <h3>Full-stack Developer, freelance</h3>
+              <p>Built TravelNest, a travel booking platform for a US startup, in a team of two. Long-running bookings are handled in the background so people aren’t left waiting. <a href="https://youtu.be/geXzj_WKZno">Watch the demo</a></p>
+              <p class="with">Python, Django, Angular, RabbitMQ, Celery, Redis, Amadeus and Google Places APIs</p>
             </div>
-        </section>
-        <!-- /.secton-skills -->
-
-        <section class="site-section section-skills">
-            <div class="container">
-                <div class="text-center">
-                    <h3>Technologies</h3>
-                    <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                </div>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>version control (git)</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="80"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>android studio</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="30"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>java swing</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>cms(wordpress)</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="85"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>adobe xd</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="80"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>devops</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="55"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                </div>
-                <br><br>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>soup ui</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Agile SDLC</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="90"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Angular 12</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                </div>
-                <br><br>
-
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>Spring Boot</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Bitbucket</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Source Tree</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="70"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                </div>
-                <br><br>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>Django Rest Framework</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>VUEjs</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>MySQL</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="30"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                </div>
-                <br><br>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="skill">
-                            <h4>PLSql</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="60"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Docker/Kubernetes</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-
-                    <div class="col-md-4">
-                        <!-- /.skill -->
-                        <div class="skill">
-                            <h4>Machine Learning</h4>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" data-transitiongoal="50"></div>
-                                <!-- /.progress-bar -->
-                            </div>
-                            <!-- /.progress -->
-                        </div>
-                        <!-- /.skill -->
-                    </div>
-                </div>
+          </li>
+          <li>
+            <p class="when">Sep 2021 to Apr 2022</p>
+            <div>
+              <h3>Full-stack Developer, Nevitech</h3>
+              <p>Developed a complaint classifier that reads customer issues and routes each one to the right department, plus the frontend for submitting and tracking them. <a href="https://klassifier.com/home/en">Visit Klassifier</a></p>
+              <p class="with">Java, Spring Boot, MySQL, TypeScript, Angular</p>
             </div>
-        </section>
-        <!-- /.secton-technologies -->
-
-        <section id="service" class="site-section section-services overlay text-center">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <h3>What i do</h3>
-                        <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="service">
-                            <img src="assets/img/front-end.svg" alt="Front End Developer">
-                            <h4>Current Occupation</h4>
-                            <p>Currenty Working as a software engineer at Allainz Turkey, we develop new interfaces for the Allianz Turkey customers and also transform the old ones into new tehcnologies using Angular, SpringFramework, PLSql, Jira, Kibana, Kubernetes,Bitbucket, CAS and more…</p>
-                        </div>
-                        <!-- /.service -->
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="service">
-                            <img src="assets/img/back-end.svg" alt="Back End Developer">
-                            <h4>Side Projects</h4>
-                            <p>Beside my full time job as a full-stack web developer, i currently work with an USA based project which visions on making the next OTA(online travel agency) system called Apyia, we use Django Template Engin And Django Rest Framework, Java Script, HTML, CSS, Relational Database and more...</p>
-                        </div>
-                        <!-- /.service -->
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="service">
-                            <img src="assets/img/consultancy.svg" alt="Coding">
-                            <h4>Hobbies</h4>
-                            <p>Reading Books, Playing Football(Soccer), Traveling, Nature Walk</p>
-                        </div>
-                        <!-- /.service -->
-                    </div>
-                </div>
+          </li>
+          <li>
+            <p class="when">Sep 2017 to 2022</p>
+            <div>
+              <h3>Computer Science, Gebze Technical University</h3>
+              <p>Bachelor’s degree, with coursework in systems programming, design patterns, databases, data structures and backend development.</p>
             </div>
-        </section>
-        <!-- /.secton-services -->
+          </li>
+        </ol>
+      </div>
+    </section>
 
-        <section id="portfolio" class="site-section section-portfolio">
-            <div class="container">
-                <div class="text-center">
-                    <h3>My Projects</h3>
-                    <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                </div>
-                <div class="row">
-                    <div class="col-md-4 col-xs-6" class="styled-div">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem13"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/travelnest.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>TravelNest OTA System</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6" class="styled-div">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem14"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/springbootcrudauth.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>CRUD And Auth Using Spring + Angular</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6" class="styled-div">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem5"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/mechanical_1.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Ball Bouncer Project</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <br>
-                <div class="row">
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem7"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/epidemic_simulator.jpeg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Covid-19 Simulator</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem8"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/bookworm.png" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Project Book Worm</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem9"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/ER_Diagram.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Hotel Management Systems DBMS</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <br>
-                <div class="row">
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem10"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/TSP.jpeg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Generilized TSP And MGRP</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem11"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/Zippel_Algo.jpeg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Zippel-Algorithm-Implementation-With-Python</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem12"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/network.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Network Management System For Private Networks</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <br>
-                <div class="row">
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem1"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/img/Portfolio-1.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Tribute Page</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem2"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/img/Portfolio-2.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Technical Doc Webpage</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem3"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/img/Portfolio-3.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Survey Form</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <br>
-                <div class="row" class="styled-div">
-                    <div class="col-md-4 col-xs-6" class="styled-div">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem4"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/img/Portfolio-4.jpg" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Product Landing Page</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-4 col-xs-6" class="styled-div">
-                        <a href="#" data-toggle="modal" data-target="#portfolioItem6"><span></span>
-                            <div class="portfolio-item">
-                                <img src="assets/projects/images/airportAdministration.png" class="img-res" alt="">
-                                <div class="portfolio-item-info">
-                                    <h4>Airport Management Systems</h4>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div><br><br>
-
-            <div class=" container-fluid">
-            <div class="text-center">
-                <h3>Certifications</h3>
-                <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-            </div>
-
-            </div>
-            <div class="row" id="gallery" style="text-align: center;">
-                <img src="assets/img/certifications/JavaScriptAlgorthmsAndDataStructuresCertifications.PNG" alt="">
-            </div>
-        </section>
-        <section class="site-section section-counters text-center">
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-4 col-xs-12">
-                        <p class="counter start" data-to="6" data-speed="2000"></p>
-                        <h4>Years Coding Experience</h4>
-                    </div>
-                    <div class="col-sm-4 col-xs-12">
-                        <p class="counter start" data-to="20" data-speed="2000">0</p>
-                        <h4>Major Projects Completed</h4>
-                    </div>
-                    <div class="col-sm-4 col-xs-12">
-                        <p id="infinity" class="counter" data-from="0" data-to="1" data-speed="1000">0</p>
-                        <h4>Seconds on this site :)</h4>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="contact" class="site-section section-form text-center">
-            <div class="container">
-
-                <h3>Contact</h3>
-                <img src="assets/img/lines.svg" class="img-lines" alt="lines">
-                <form action="https://usebasin.com/f/de7ea8d6e87e" method="POST">
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <input type="text" name="name" class="form-control mt-x-0" placeholder="Name" required>
-                        </div>
-                        <div class="col-sm-6">
-                            <input type="email" name="email" class="form-control" placeholder="Email" required>
-                        </div>
-                        <div class="col-sm-12">
-                            <textarea name="message" id="mesaage" class="form-control" placeholder="Message" required></textarea>
-                        </div>
-                    </div>
-                    <button href="#" class="btn btn-border" type="submit">Text Me <span class="glyphicon glyphicon-send"></span></button>
-                  </form>
-            </div>
-        </section>
-
-    </main>
-    <footer id="colophon" class="site-footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-4 col-xs-12">
-                    <a class="icon facebook-bg" href="https://www.facebook.com/muhammadashraf.yawar/"><i class="icon-facebook"></i></a>
-                    <a class="icon twitter-bg" href="https://twitter.com/AshrafYawar1"><i class="icon-twitter"></i></a>
-                    <a class="icon linkedin-bg" href="https://www.linkedin.com/in/ashraf-yawar-a15379181/"><i class="icon-linkedin"></i></a>
-                    <a class="icon github-bg" href="https://github.com/ashrafyawar"><i class="icon-github"></i></a>
-
-                </div>
-                <div class="col-sm-4 col-sm-offset-0 col-xs-6 col-xs-offset-3">
-                    <p class="copyright">2021. All Rights Reserved</p>
-                </div>
-                <div class="col-sm-4 col-xs-3">
-                    <div class="text-right page-scroll">
-                        <a class="icon icon-up-bg" href="#hero"><i class="icon-up"></i></a>
-                    </div>
-                </div>
-            </div>
+    <section class="skills wrap" id="skills">
+      <h2>Skills</h2>
+      <p class="legend"><span class="dot full"></span> Strongest <span class="dot"></span> Working knowledge</p>
+      <div class="lines">
+        <div class="line" style="--c:#2140C8">
+          <h3>Backend</h3>
+          <ul><li class="s">Java</li><li class="s">Spring Boot</li><li class="s">Python</li><li class="s">C and C++</li><li>Django</li><li>Node.js</li><li>C#</li></ul>
         </div>
-    </footer>
-    <div id="portfolioItem1" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-1.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Tribute Page</h4>
-                    <p>This is a simple html5/css3 project in which i developed a tribute webpage while studing online on "freecodecamp"</p>
-                </div>
-                <div class="modal-footer">
-                    <a href="assets/projects/tribute_page/tributePage.html" target="_blank" class="btn btn-fill">Visit Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
+        <div class="line" style="--c:#E2432F">
+          <h3>Frontend</h3>
+          <ul><li class="s">Angular</li><li class="s">JavaScript</li><li class="s">HTML and CSS</li><li>TypeScript</li><li>Vue</li><li>React</li></ul>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem2" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-2.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Technical Doc Page</h4>
-                    <p>This is a simple html5/css3 project in which i developed a Technical Documentaion Webpage while studing online on "freecodecamp"</p>
-                </div>
-                <div class="modal-footer">
-                    <a href="assets/projects/technical_documentation_page/technicalDocumentationPage.html" target="_blank" class="btn btn-fill">Visit Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
+        <div class="line" style="--c:#0C8A6A">
+          <h3>Data</h3>
+          <ul><li>Oracle PL/SQL</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li></ul>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem3" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-3.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Survey Form</h4>
-                    <p>This is a simple html5/css3 project in which i developed a Survey Form Webpage while studing online on "freecodecamp"
-                        <p>
-                </div>
-                <div class="modal-footer">
-                    <a href="assets/projects/survey_form_page/surveyFormPage.html" target="_blank" class="btn btn-fill">Visit Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
+        <div class="line" style="--c:#8A3FC2">
+          <h3>Integration and security</h3>
+          <ul><li>REST</li><li>gRPC</li><li>RabbitMQ</li><li>Oracle ESB</li><li>JWT</li><li>OAuth2</li></ul>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem4" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-4.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Product Landing Page</h4>
-                    <p>This is a simple html5/css3 project in which i developed a Product Landing Page while studing online on "freecodecamp"</p>
-                </div>
-                <div class="modal-footer">
-                    <a href="assets/projects/product_landing_page/productLandingPage.html" target="_blank" class="btn btn-fill">Visit Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
+        <div class="line" style="--c:#101A3A">
+          <h3>Delivery and monitoring</h3>
+          <ul><li class="s">Linux</li><li>Git</li><li>Docker</li><li>Kubernetes</li><li>OpenShift</li><li>Dynatrace</li><li>ELK</li></ul>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem5" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-5.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">CSE396 Group1 Project</h4>
-                    <p>CSE396 Group1 Semester Project</p>
-                    <a href="https://youtu.be/uS5646jweyM" target="_blank">Video Explanition</a>
+      </div>
+      <p class="also">I work with microservices, event-driven and layered architecture, SOLID principles and design patterns. Other tools I’ve used include Jira, Bamboo, Swagger, Postman, SoapUI, n8n and OpenText.</p>
+    </section>
 
-                </div>
-                <div class="modal-footer">
-                    <a href="https://ballbouncer-group1.github.io/" target="_blank" class="btn btn-fill">Visit Web Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem6" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/img/Portfolio-6.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Java Semester Project</h4>
-                    <p>Airport Management System Using Java And Java Swing </p>
-                    <a href="https://www.youtube.com/watch?v=scWSrEatLXc" target="_blank">Video Explanition</a>
-                </div>
-                <div class="modal-footer">
-                    <a href="assets/projects/dataStructureProject/html/dataProject.html" target="_blank" class="btn btn-fill">Visit Page</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem7" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/epidemic_simulator.jpeg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Covid-19 Simulator</h4>
-                    <p>My 7th Semester Project</p>
-                    <div class="modal-footer">
-                        <a href="assets\apps\Epidemic Simulator.exe" class="btn btn-fill" target="_blank" download>Download App For Windows 10</a>
-                    </div>
-                    <div></div>
-                    <div></div>
-                    <a href="https://youtu.be/cDb3XDi47NA" target="_blank">Video Explanition</a>
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/Covid_19-Simulator-Using-Java/tree/ashrafyawar-patch-1" target="_blank" class="btn btn-fill">Visit Source Code</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem8" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/bookworm.png" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Project Book Worm</h4>
-                    <p>A book recommendation system , full stack web application and machine learning with data analysis</p>
-                    <a href="https://youtu.be/Byn55xyMOlQ" target="_blank">Video Explanition</a>
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="p-travel">
+            <div class="shot"><img src="assets/img/web/travelnest.webp" width="1360" height="710" alt="TravelNest home page with a flight search form"></div>
+            <h3>TravelNest</h3>
+            <p>An online travel agency for a US startup, with search built on the Amadeus and Google Places APIs and a Django backend.</p>
+            <p class="links"><a href="https://youtu.be/geXzj_WKZno">Watch the demo</a></p>
+          </article>
 
-                </div>
-                <div class="modal-footer">
-                    <a href="https://booookwormgtu.herokuapp.com/" target="_blank" class="btn btn-fill">Visit Website</a>
-                </div>
+          <article class="p-jwt">
+            <div class="shot flow">
+              <svg viewBox="0 0 400 330" role="img" aria-label="An Angular app sends a signed token to Spring Security, which checks it before data is read from MySQL.">
+                <path class="wire" d="M200 72V256"/>
+                <g class="token"><rect x="172" y="-13" width="56" height="26"/><text x="200" y="5">JWT</text></g>
+                <g><rect x="60" y="24" width="280" height="56"/><text x="200" y="59">Angular</text></g>
+                <g class="guard"><rect x="60" y="137" width="280" height="56"/><text x="200" y="172">Spring Security</text></g>
+                <g><rect x="60" y="250" width="280" height="56"/><text x="200" y="285">MySQL</text></g>
+              </svg>
             </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem9" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/ER_Diagram.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Hotel Management Systems</h4>
-                    <p>To manage the data flow between various offices and to ease the reservation process of a customer in a hotel, it’s a good idea to develop a system which will save employees’ and customer’s time and increase the productivity of a hotel.</p>
-                    <a href="https://www.youtube.com/watch?v=xR4YtGe8Rp4" target="_blank">Video Explanition</a>
+            <h3>Sign-in and roles with Spring and Angular</h3>
+            <p>A Spring Boot API with JWT authentication, separate user and admin views, and weather data that can be filtered.</p>
+            <p class="links"><a href="https://youtu.be/EoBOafwPAPQ">Watch the demo</a> <a href="https://github.com/ashrafyawar/JWT-CRUD-Using-Angular-Spring-MySQL">Read the code</a></p>
+          </article>
 
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/Hotel-Management-System-DBMS-Project" target="_blank" class="btn btn-fill">Visit Project's Github</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem10" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/TSP.jpeg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Generilized TSP And MGRP</h4>
-                    <p>CSE Graduation Project II</p>
-                    <div class="modal-footer">
-                        <a href="assets\apps\tsp.exe" class="btn btn-fill" target="_blank" download>Download App For Windows</a>
-                    </div>
-                    <div></div>
-                    <div></div>
-                    <a href="https://www.youtube.com/watch?v=RDNphFgWQ2M&ab_channel=AshrafYawar" target="_blank">Video Explanition</a>
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/Minimum_General_Routing_Problem_Graduation_Project_II" target="_blank" class="btn btn-fill">Visit Source Code</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem11" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/Zippel_Algo.jpeg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Zippel's Algorithm Implementation With Python</h4>
-                    <p>In this project, we implemented Zippel's algorithm using python and pygame</p>
-                    <a href="https://www.youtube.com/watch?v=X_CgiK3mx4c&ab_channel=AshrafYawar" target="_blank">Video Explanition</a>
+          <article class="p-covid">
+            <div class="shot sim"><canvas id="sim" role="img" aria-label="Small live simulation: moving dots infect each other, then recover."></canvas></div>
+            <h3>Covid-19 simulator</h3>
+            <p>A Java desktop app that uses design patterns to simulate an epidemic in an imaginary city. The moving dots are a small browser version of the idea.</p>
+            <p class="links"><a href="https://youtu.be/cDb3XDi47NA">Watch the demo</a> <a href="https://github.com/ashrafyawar/Covid-19-Simulator-Using-Java">Read the code</a> <a href="assets/apps/Epidemic_Simulator.exe" download>Download for Windows</a></p>
+          </article>
 
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/Zippel-Algorithm-Implementation-With-GUI" target="_blank" class="btn btn-fill">Visit Github</a>
-                </div>
-            </div>
-            <!-- /.modal-content -->
+          <article class="p-network">
+            <div class="shot"><img src="assets/img/web/network.webp" width="1360" height="731" alt="Network management dashboard with device counts and recent logs"></div>
+            <h3>Private 5G network manager</h3>
+            <p>A full-stack app that simulates managing and monitoring private networks, built with Vue, Django and PostgreSQL.</p>
+            <p class="links"><a href="https://youtu.be/yAlNvwV-gII">Watch the demo</a> <a href="https://github.com/ashrafyawar/Network-Management-System-With-VUEjs-Django-PostgreSQL">Read the code</a></p>
+          </article>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem12" class="modal fade" role="dialog">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/network.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">Network Management Systems For 5G Private Networks</h4>
-                    <p>In this project, i developed a full stack application which simulates a management and monitoring system for private networks.</p>
-                    <a href="https://www.youtube.com/watch?v=yAlNvwV-gII&t=2s" target="_blank">Video Explanition</a>
 
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/Network-Management-System-With-VUEjs-Django-PostgreSQL" target="_blank" class="btn btn-fill">Visit Github</a>
-                </div>
+        <h3 class="more-title">More projects</h3>
+        <div class="more">
+          <details>
+            <summary>Traveling salesperson and general routing <span>Graduation project</span></summary>
+            <div class="more-body">
+              <div><p>A generalized TSP solution using Christofides’ approximation algorithm, compared with exhaustive search on speed and route quality. The map at the top of this page is a nod to it and uses a simpler method called 2-opt.</p>
+              <p class="links"><a href="https://youtu.be/RDNphFgWQ2M">Watch the demo</a> <a href="https://github.com/ashrafyawar/Minimum_General_Routing_Problem_Graduation_Project">Read the code</a> <a href="assets/apps/tsp.exe" download>Download for Windows</a></p></div>
             </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem13" class="modal fade" role="dialog" class="styled-div">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/travelnest.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">TravelNest OTA System</h4>
-                    <p>It's an Online Travel Agency System Developed Using, Django, HTML, CSS, JavaScript, SQL, Amadeus APIs, Google Maps APIs, Google Places APIs, Django Template Engine, Session Based Authentication and more...</p>
-                </div>
-                <div class="modal-footer">
-                    <a href="https://youtu.be/geXzj_WKZno" target="_blank">Video Explanition</a>
-                </div>
+          </details>
+          <details>
+            <summary>Book Worm <span>Django, machine learning</span></summary>
+            <div class="more-body">
+              <div><p>A team-built web app that recommends books using machine learning models and data analysis, with Django, PostgreSQL and Firebase.</p>
+              <p class="links"><a href="https://youtu.be/Byn55xyMOlQ">Watch the demo</a> <a href="https://github.com/ashrafyawar/Book-Worm-Web-Application">Read the code</a></p></div>
+              <img src="assets/img/web/bookworm.webp" width="1360" height="710" loading="lazy" alt="Book Worm page showing a grid of book covers">
             </div>
-            <!-- /.modal-content -->
-        </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <div id="portfolioItem14" class="modal fade" role="dialog" class="styled-div">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <a class="close" data-dismiss="modal"><span class="glyphicon glyphicon-remove"></span></a>
-                    <img class="img-res" src="assets/projects/images/springbootcrudauth.jpg" alt="">
-                </div>
-                <div class="modal-body">
-                    <h4 class="modal-title">CRUD And Auth Using Spring + Angular</h4>
-                    <p>It's Full-Stack Web Application using: Java, Spring Boot, HTML,CSS, JavaScript, Angular, Typescript, MySQL, IntelliJ,VSCode, MySQL Workbench and more...</p>
-                    <a href="https://youtu.be/EoBOafwPAPQ" target="_blank">Video Explanition</a>
-                </div>
-                <div class="modal-footer">
-                    <a href="https://github.com/ashrafyawar/JWT-CRUD-Using-Angular-Spring-MySQL" target="_blank" class="btn btn-fill">Visit Web Page</a>
-                </div>
+          </details>
+          <details>
+            <summary>Systems programming in C <span>Linux, threads, sockets</span></summary>
+            <div class="more-body">
+              <div><p>University projects on processes, semaphores, threads and sockets. The final one is a set of client, server and worker programs that answer queries together.</p>
+              <p class="links"><a href="https://github.com/ashrafyawar/Systems-Programming-Projects">Read the code</a></p></div>
             </div>
-            <!-- /.modal-content -->
+          </details>
+          <details>
+            <summary>Ball Bouncer <span>Robotics team project</span></summary>
+            <div class="more-body">
+              <div><p>A semester project by a team of computer engineering students.</p>
+              <p class="links"><a href="https://youtu.be/uS5646jweyM">Watch the demo</a> <a href="https://github.com/ashrafyawar/Ball-Bouncer-Project">Read the code</a></p></div>
+              <img src="assets/img/web/ball-bouncer.webp" width="700" height="578" loading="lazy" alt="Servo arms mounted around a clear acrylic base with a circuit board">
+            </div>
+          </details>
+          <details>
+            <summary>Airport management system <span>Java, Swing</span></summary>
+            <div class="more-body">
+              <div><p>A desktop app for running an airport, built by our data structures and algorithms team in pure Java.</p>
+              <p class="links"><a href="https://youtu.be/scWSrEatLXc">Watch the demo</a> <a href="assets/projects/dataStructureProject/html/dataProject.html">Read the write-up</a> <a href="https://github.com/ashrafyawar/Airport-Management-System-GUI-Project">Read the code</a></p></div>
+              <img src="assets/img/web/airport.webp" width="1360" height="765" loading="lazy" alt="Airport administration screen of the desktop app">
+            </div>
+          </details>
+          <details>
+            <summary>Hotel management database <span>SQL</span></summary>
+            <div class="more-body">
+              <div><p>Database design for a hotel, covering reservations and the flow of data between offices.</p>
+              <p class="links"><a href="https://www.youtube.com/watch?v=xR4YtGe8Rp4">Watch the demo</a> <a href="https://github.com/ashrafyawar/Hotel-Management-System-DBMS-Project">Read the code</a></p></div>
+              <img src="assets/img/web/hotel-er.webp" width="1360" height="1039" loading="lazy" alt="Entity relationship diagram of the hotel database">
+            </div>
+          </details>
+          <details>
+            <summary>Zippel’s algorithm <span>Python, Pygame</span></summary>
+            <div class="more-body">
+              <div><p>A team implementation of Zippel’s algorithm for multivariate polynomial interpolation, with a graphical interface.</p>
+              <p class="links"><a href="https://www.youtube.com/watch?v=X_CgiK3mx4c">Watch the demo</a> <a href="https://github.com/ashrafyawar/Zippel-Algorithm-Implementation-With-GUI">Read the code</a></p></div>
+            </div>
+          </details>
+          <details>
+            <summary>My first web pages <span>HTML and CSS</span></summary>
+            <div class="more-body">
+              <div><p>Four pages I made while learning with freeCodeCamp. I keep them here to remember where I started.</p>
+              <p class="links"><a href="assets/projects/tribute_page/tributePage.html">Tribute page</a> <a href="assets/projects/technical_documentation_page/technicalDocumentationPage.html">Technical documentation</a> <a href="assets/projects/survey_form_page/surveyFormPage.html">Survey form</a> <a href="assets/projects/product_landing_page/productLandingPage.html">Product landing page</a></p></div>
+            </div>
+          </details>
         </div>
-        <!-- /.modal-dialog -->
-    </div>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-    <script src="assets/js/skrollr.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-progressbar/0.9.0/bootstrap-progressbar.min.js"></script>
-    <script src="assets/js/jquery.countTo.min.js"></script>
-    <script src="assets/js/script.js"></script>
-    <script>
-        $(function () {
+      </div>
+    </section>
 
-            // Select the <img> inside the gallery to manipulate it later
-            var galleryImage = $("#gallery").find("img").first();
-        
-            // Initialize an array of all images for the gallery
-            var images = [
-            "assets/img/certifications/20 The Complete jQuery Course.jpg",
-            "assets/img/certifications/22 Aspire Institute Leadership Certification.jpg",
-            "assets/img/certifications/23 Master Spring Framework.jpg",
-            "assets/img/certifications/Build A Website From Scratch Certification.jpg",
-            "assets/img/certifications/Responsice Web Design 300 Hours Course Certification.PNG",
-            "assets/img/certifications/Build Your Own Website Certification.jpg",
-            "assets/img/certifications/C++ Development Certification.jpg",
-            "assets/img/certifications/The HTML And CSS Bootcamp.jpg",
-            "assets/img/certifications/6 Software Design For Web Applications.jpg",
-            "assets/img/certifications/8 SDLC.jpg",
-            "assets/img/certifications/9 Software Development From A To Z.jpg",
-            "assets/img/certifications/10 Software Engineering 101.jpg",
-            "assets/img/certifications/11 Java Programming For Complete Bigenners.jpg",
-            "assets/img/certifications/12 JavaScript Bootcamp.jpg",
-            "assets/img/certifications/13 Oracle Sql.jpg",
-            "assets/img/certifications/14 UX Design Fudemendatals.jpg",
-            "assets/img/certifications/15 XML Schema Definition In Easy Steps.jpg",
-            "assets/img/certifications/16 API And Web Service Introduction.jpg",
-            "assets/img/certifications/17 Web Services Rest API Testing With SoapUI.jpg",
-            "assets/img/certifications/18 Agile Crash Course.jpg",
-            "assets/img/certifications/19 Hour CSS.jpg",
-            "assets/img/certifications/21 BTK_BILGI TEKNOLOJILERINE GIRIS-1.jpg",
-            ];
-        
-            // Now, we want to cycle through all images we have and show one after the
-            // other in our gallery. For this, we create a variable i: the index of the
-            // image we want to currently show.
-            var i = 0;
-        
-            // setInterval will call whatever code is inside the callback function every
-            // 2 seconds. This way, we can change the shown image every 2 seconds.
-            setInterval(function() {
-            // First, we update the index i to the next image.
-            // However, we cannot simply do i = i+1 because that would quickly result in
-            // indexes i = 3, 4, 5 etc which are invalid for our array.
-            // So we constrain the sequence to the range 0..2 by using modulo 3 (i % 3).
-            i = (i + 1) % images.length;  // i = 1, 2, 0, 1, 2, 0, ...
-        
-            // Now, we just have to change the src attribute of the <img> to the next
-            // image we want to show.
-            // To achieve a smooth transition, we'll actually first fadeOut the old,
-            // then update the src attribute behind the scenes, and then fade it back in.
-            galleryImage.fadeOut(function() {
-                // Inside the callback, "this" refers to the galleryImage
-                $(this).attr("src", images[i]);
-                $(this).fadeIn();
-            });
-        
-            // Log current image path for debugging
-            console.log(galleryImage.attr("src"));
-        
-            }, 3000);
-        
-        });
-    </script>
+    <section class="certs wrap" id="certificates">
+      <h2>Certificates</h2>
+      <div class="fan">
+        <a href="assets/img/web/certs/btk.webp" data-cert><img src="assets/img/web/certs/btk.webp" width="1400" height="990" loading="lazy" alt="Introduction to Information Technologies, BTK Akademi, 2021"></a>
+        <a href="assets/img/web/certs/fcc-web-design.webp" data-cert><img src="assets/img/web/certs/fcc-web-design.webp" width="1400" height="827" loading="lazy" alt="Responsive Web Design, freeCodeCamp, July 2020"></a>
+        <a href="assets/img/web/certs/aspire.webp" data-cert><img src="assets/img/web/certs/aspire.webp" width="1024" height="791" loading="lazy" alt="Online Leadership Course, Aspire Institute, June 2023"></a>
+        <a href="assets/img/web/certs/fcc-javascript.webp" data-cert><img src="assets/img/web/certs/fcc-javascript.webp" width="1400" height="825" loading="lazy" alt="JavaScript Algorithms and Data Structures, freeCodeCamp, Aug 2020"></a>
+        <a href="assets/img/web/certs/spring.webp" data-cert><img src="assets/img/web/certs/spring.webp" width="1400" height="1041" loading="lazy" alt="Spring, Spring Boot, REST, JPA, Hibernate, March 2023"></a>
+      </div>
+      <details class="all-certs">
+        <summary>Show all 23 certificates</summary>
+        <ul>
+          <li><a href="assets/img/web/certs/aspire.webp" data-cert>Online Leadership Course, Aspire Institute</a> <span>June 2023</span></li>
+          <li><a href="assets/img/web/certs/spring.webp" data-cert>Spring, Spring Boot, REST, JPA, Hibernate</a> <span>March 2023</span></li>
+          <li><a href="assets/img/web/certs/btk.webp" data-cert>Introduction to Information Technologies, BTK Akademi</a> <span>2021</span></li>
+          <li><a href="assets/img/web/certs/jquery.webp" data-cert>The Complete jQuery Course</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/agile.webp" data-cert>Agile Crash Course</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/soapui.webp" data-cert>REST API Testing with SoapUI</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/css.webp" data-cert>1 Hour CSS</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/api.webp" data-cert>API and Web Service Introduction</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/xml.webp" data-cert>XML and XML Schema Definition</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/ux.webp" data-cert>User Experience Design Fundamentals</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/oracle-sql.webp" data-cert>The Complete Oracle SQL Certification Course</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/javascript.webp" data-cert>JavaScript Bootcamp</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/java.webp" data-cert>Java Programming for Complete Beginners</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/software-engineering.webp" data-cert>Software Engineering 101</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/software-development.webp" data-cert>Software Development from A to Z</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/sdlc.webp" data-cert>SDLC Overview</a> <span>Dec 2020</span></li>
+          <li><a href="assets/img/web/certs/software-design.webp" data-cert>Software Design for Web Applications</a> <span>Sept 2020</span></li>
+          <li><a href="assets/img/web/certs/fcc-javascript.webp" data-cert>JavaScript Algorithms and Data Structures, freeCodeCamp</a> <span>Aug 2020</span></li>
+          <li><a href="assets/img/web/certs/html-css.webp" data-cert>The HTML and CSS Bootcamp</a> <span>July 2020</span></li>
+          <li><a href="assets/img/web/certs/fcc-web-design.webp" data-cert>Responsive Web Design, freeCodeCamp</a> <span>July 2020</span></li>
+          <li><a href="assets/img/web/certs/website-scratch.webp" data-cert>How to Build a Website from Scratch</a> <span>April 2020</span></li>
+          <li><a href="assets/img/web/certs/own-website.webp" data-cert>How to Build Your Own Website</a> <span>April 2020</span></li>
+          <li><a href="assets/img/web/certs/cpp.webp" data-cert>C++ Development Tutorial Series</a> <span>April 2020</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Have something to build? Write to me.</h2>
+          <ul class="social">
+            <li><a href="https://www.linkedin.com/in/ashrafyawar/">LinkedIn</a></li>
+            <li><a href="https://github.com/ashrafyawar">GitHub</a></li>
+            <li><a href="https://www.youtube.com/@ashrafyawar1039/videos">YouTube</a></li>
+            <li><a href="https://www.instagram.com/esrefyaver/">Instagram</a></li>
+          </ul>
+        </div>
+        <form action="https://usebasin.com/f/de7ea8d6e87e" method="POST">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn btn-solid" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>© 2026 Eşref Yaver</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="viewer" aria-label="Certificate">
+    <button type="button" class="btn btn-solid" id="viewer-close">Close</button>
+    <img alt="" id="viewer-img">
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
 </body>
-
 </html>
