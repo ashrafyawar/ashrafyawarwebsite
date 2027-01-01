@@ -275,6 +275,31 @@
     pause.textContent = paused ? 'Play animations' : 'Pause animations';
   });
 
+  /* ---------- Opening screen: certificates glide past, and can be swiped ---------- */
+  const strip = $('#strip');
+  if (!calm) {
+    const own = [...strip.children];
+    own.forEach(li => { // a second set makes the loop seamless; it is skipped by keyboards and screen readers
+      const copy = li.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      $('a', copy).tabIndex = -1;
+      strip.append(copy);
+    });
+    let x = 0, hold = 2600, held = false;
+    const rest = () => { hold = 2500; };
+    strip.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') held = true; });
+    strip.addEventListener('pointerleave', () => { held = false; });
+    ['touchstart', 'touchmove', 'wheel'].forEach(t => strip.addEventListener(t, rest, { passive: true }));
+    loop(strip, dt => {
+      const lap = strip.children[own.length].offsetLeft - strip.children[0].offsetLeft;
+      if (Math.abs(strip.scrollLeft - x) > 2) { x = strip.scrollLeft; rest(); } // moved by the visitor
+      if (x >= lap) { x -= lap; strip.scrollLeft = x; }
+      if (held || strip.matches(':focus-within') || $('#viewer').open || (hold -= dt) > 0) return;
+      x += dt * .035;
+      strip.scrollLeft = x;
+    });
+  }
+
   /* ---------- Name: letters widen near the pointer ---------- */
   const title = $('.hero h1');
   title.setAttribute('aria-label', title.textContent.trim());
@@ -385,8 +410,8 @@
   $$('.fan a').forEach((a, i, all) => {
     const n = i - (all.length - 1) / 2;
     a.style.setProperty('--n', n);
-    a.style.setProperty('--r', `${n * 5}deg`);
-    a.style.setProperty('--y', `${n * n * 9}px`);
+    a.style.setProperty('--r', `${n * 3}deg`);
+    a.style.setProperty('--y', `${n * n * 4}px`);
   });
   const viewer = $('#viewer'), big = $('#viewer-img');
   document.addEventListener('click', e => {
